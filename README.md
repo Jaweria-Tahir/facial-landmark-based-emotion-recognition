@@ -139,7 +139,6 @@ See the `Reproduction/` folder for the feature extraction notebook, `extracted_l
 - Dlib landmarks are used (the paper says AAM/ASM in its algorithm but Dlib in Section 5.1).
 - We get 111 triangles, the paper says 109.
 - Our CK+ copy has about 3 frames per sequence (964 images).
-- The Decision Tree JAFFE subject-split row in master_results.csv needs a re-run.
 - Similarity metrics (MSE, PSNR and others) are not reproduced.
 
 ## Citations
