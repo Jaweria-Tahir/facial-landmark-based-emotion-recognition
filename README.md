@@ -91,48 +91,7 @@ Compare original paper results with our random-split results, subject-based resu
 
 ## Folder layout
 
-Put the notebooks in the project folder (the same folder that contains datasets, models and outputs).
-
-```
-ML_Project_GroupXX/
-  README.md
-  requirements.txt
-  Feature_Extraction.ipynb
-  code/
-    1-KNN.ipynb
-    2-Decision_Tree.ipynb
-    3-SVM.ipynb
-    4_Random_Forest.ipynb
-    5_Naive_Bayes.ipynb
-    6_QDA.ipynb
-    master_results.csv
-  datasets/            (NOT uploaded, see below)
-    JAFFE/
-    CK+/
-    KDEF_and_AKDEF/KDEF/(not for distribution)
-  models/
-    shape_predictor_68_face_landmarks.dat
-    haarcascade_frontalface_default.xml
-  outputs/             (made by Feature_Extraction.ipynb;run it)
-```
-
-## Setup
-
-Open Anaconda Prompt and run these one at a time:
-
-```
-conda create -n fer python=3.10
-conda activate fer
-pip install -r requirements.txt
-python -c "import dlib; print(dlib.__version__)"
-```
-
-If a version number prints, Dlib is installed.
-
-Then download two files into the models/ folder:
-
-1. shape_predictor_68_face_landmarks.dat (Dlib 68-point face landmark model)
-2. haarcascade_frontalface_default.xml (comes with OpenCV)
+See the `Reproduction/` folder for the feature extraction notebook, `extracted_landmarks.pkl`, and the `code/` folder containing notebooks for all six trained classifiers.
 
 ## Dataset access (we do not share the data)
 
