@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.local
+__pycache__/
+.ipynb_checkpoints/
+datasets/
+outputs/

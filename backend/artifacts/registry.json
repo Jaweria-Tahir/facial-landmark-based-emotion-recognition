@@ -1,0 +1,68 @@
+{
+ "user_default": {
+  "classifier": "svm",
+  "split": "subject"
+ },
+ "models": [
+  {
+   "classifier": "knn",
+   "split": "random",
+   "file": "random_CKplus_knn.pkl"
+  },
+  {
+   "classifier": "naive_bayes",
+   "split": "random",
+   "file": "random_CKplus_naive_bayes.pkl"
+  },
+  {
+   "classifier": "qda",
+   "split": "random",
+   "file": "random_CKplus_qda.pkl"
+  },
+  {
+   "classifier": "svm",
+   "split": "random",
+   "file": "random_CKplus_svm.pkl"
+  },
+  {
+   "classifier": "decision_tree",
+   "split": "random",
+   "file": "random_JAFFE_decision_tree.pkl"
+  },
+  {
+   "classifier": "random_forest",
+   "split": "random",
+   "file": "random_JAFFE_random_forest.pkl"
+  },
+  {
+   "classifier": "knn",
+   "split": "subject",
+   "file": "subject_CKplus_knn.pkl"
+  },
+  {
+   "classifier": "naive_bayes",
+   "split": "subject",
+   "file": "subject_CKplus_naive_bayes.pkl"
+  },
+  {
+   "classifier": "decision_tree",
+   "split": "subject",
+   "file": "subject_KDEF_decision_tree.pkl"
+  },
+  {
+   "classifier": "qda",
+   "split": "subject",
+   "file": "subject_KDEF_qda.pkl"
+  },
+  {
+   "classifier": "random_forest",
+   "split": "subject",
+   "file": "subject_KDEF_random_forest.pkl"
+  },
+  {
+   "classifier": "svm",
+   "split": "subject",
+   "file": "subject_KDEF_svm.pkl"
+  }
+ ]
+}
