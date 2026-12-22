@@ -4,5 +4,3 @@ dist/
 .env.local
 __pycache__/
 .ipynb_checkpoints/
-datasets/
-outputs/
