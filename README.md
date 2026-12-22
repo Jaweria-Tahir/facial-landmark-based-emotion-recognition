@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36714036/README.md)
 # Facial Expression Recognition Using Machine Learning
 
 Reproduction of a research paper on facial expression recognition using 68-point facial landmarks, Delaunay triangulation, and six classical machine learning classifiers. Evaluates model performance across four facial expression datasets and compares results with the original paper.
