@@ -3,7 +3,17 @@
 ## Abstract
 
 This project recognizes emotions from face images. It is an approximate reproduction of Ayeche and Alti (2021). We find 68 face landmarks, build triangles between them, and get 888 features per image. We compare six classical machine learning models on JAFFE, CK+ and KDEF. We test in two ways: with new people (subject-based) and with a random image split. SVM gives the best overall result. A React web app with a Python backend is also included.
-https://facial-landmark-based-emotion-recog-sand.vercel.app/
+
+## Web Application
+
+Try the live application: [Facial Landmark-Based Emotion Recognition](https://facial-landmark-based-emotion-recog-sand.vercel.app/)
+
+The web application provides two modes:
+
+- **User Mode:** A simple interface where users upload a face image and receive an emotion prediction using the default selected model.
+- **Developer Mode:** Allows users to experiment with different classifiers and test their performance using both random and subject-based data splits.
+  
+The application makes it easy to explore the reproduced research pipeline and compare how different models and data-splitting strategies affect predictions.
 
 ## Research Paper
 
