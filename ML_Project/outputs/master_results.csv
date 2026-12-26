@@ -1,0 +1,421 @@
+Model,Dataset,Metric,Result
+Random Forest,JAFFE,Accuracy,39.53488372
+Random Forest,JAFFE,Precision,47.31292517
+Random Forest,JAFFE,Recall,39.45578231
+Random Forest,JAFFE,F1-score,40.16483516
+Random Forest,JAFFE,Training Time,1.3918207
+Random Forest,JAFFE,Prediction Time,0.051083
+Random Forest,CK+,Accuracy,77.60416667
+Random Forest,CK+,Precision,75.08477633
+Random Forest,CK+,Recall,70.32158318
+Random Forest,CK+,F1-score,68.83401919
+Random Forest,CK+,Training Time,5.2058171
+Random Forest,CK+,Prediction Time,0.0435751
+Random Forest,JAFFE - Random Split,Accuracy,79.06976744
+Random Forest,JAFFE - Random Split,Precision,79.74489796
+Random Forest,JAFFE - Random Split,Recall,79.25170068
+Random Forest,JAFFE - Random Split,F1-score,78.59188431
+Random Forest,JAFFE - Random Split,Training Time,1.5974445
+Random Forest,JAFFE - Random Split,Prediction Time,0.0562618
+Random Forest,CK+ - Random Split,Accuracy,89.11917098
+Random Forest,CK+ - Random Split,Precision,89.5993918
+Random Forest,CK+ - Random Split,Recall,84.35863234
+Random Forest,CK+ - Random Split,F1-score,86.00928705
+Random Forest,CK+ - Random Split,Training Time,5.2545741
+Random Forest,CK+ - Random Split,Prediction Time,0.0390606
+Random Forest,KDEF - Subject-Based,Accuracy,66.32653061
+Random Forest,KDEF - Subject-Based,Precision,68.54636591
+Random Forest,KDEF - Subject-Based,Recall,66.32653061
+Random Forest,KDEF - Subject-Based,F1-score,65.88411588
+Random Forest,KDEF - Subject-Based,Training Time,2.7056755
+Random Forest,KDEF - Subject-Based,Prediction Time,0.0388645
+Random Forest,KDEF - Random Split,Accuracy,74.48979592
+Random Forest,KDEF - Random Split,Precision,74.33062969
+Random Forest,KDEF - Random Split,Recall,74.48979592
+Random Forest,KDEF - Random Split,F1-score,74.06760567
+Random Forest,KDEF - Random Split,Training Time,2.766408
+Random Forest,KDEF - Random Split,Prediction Time,0.0406338
+Naive Bayes,JAFFE,Accuracy,30.23255814
+Naive Bayes,JAFFE,Precision,39.96598639
+Naive Bayes,JAFFE,Recall,29.93197279
+Naive Bayes,JAFFE,F1-score,30.54421769
+Naive Bayes,JAFFE,Training Time,0.0301183
+Naive Bayes,JAFFE,Prediction Time,0.0255591
+Naive Bayes,JAFFE - Random Split,Accuracy,51.1627907
+Naive Bayes,JAFFE - Random Split,Precision,65.2958153
+Naive Bayes,JAFFE - Random Split,Recall,51.70068027
+Naive Bayes,JAFFE - Random Split,F1-score,52.83446712
+Naive Bayes,JAFFE - Random Split,Training Time,0.0701501
+Naive Bayes,JAFFE - Random Split,Prediction Time,0.0258404
+Naive Bayes,CK+,Accuracy,78.64583333
+Naive Bayes,CK+,Precision,70.01046572
+Naive Bayes,CK+,Recall,69.69078541
+Naive Bayes,CK+,F1-score,68.30828414
+Naive Bayes,CK+,Training Time,0.0602663
+Naive Bayes,CK+,Prediction Time,0.0546661
+Naive Bayes,CK+ - Random Split,Accuracy,79.79274611
+Naive Bayes,CK+ - Random Split,Precision,74.27669748
+Naive Bayes,CK+ - Random Split,Recall,74.52696255
+Naive Bayes,CK+ - Random Split,F1-score,73.40813773
+Naive Bayes,CK+ - Random Split,Training Time,0.0529221
+Naive Bayes,CK+ - Random Split,Prediction Time,0.0488265
+Naive Bayes,KDEF - Subject-Based,Accuracy,59.18367347
+Naive Bayes,KDEF - Subject-Based,Precision,59.3817878
+Naive Bayes,KDEF - Subject-Based,Recall,59.18367347
+Naive Bayes,KDEF - Subject-Based,F1-score,56.68194551
+Naive Bayes,KDEF - Subject-Based,Training Time,0.0373424
+Naive Bayes,KDEF - Subject-Based,Prediction Time,0.0231917
+Naive Bayes,KDEF - Random Split,Accuracy,70.40816327
+Naive Bayes,KDEF - Random Split,Precision,69.60884354
+Naive Bayes,KDEF - Random Split,Recall,70.40816327
+Naive Bayes,KDEF - Random Split,F1-score,68.4757853
+Naive Bayes,KDEF - Random Split,Training Time,0.0338025
+Naive Bayes,KDEF - Random Split,Prediction Time,0.0213498
+QDA,JAFFE,Accuracy,18.60465116
+QDA,JAFFE,Precision,14.28571429
+QDA,JAFFE,Recall,18.02721088
+QDA,JAFFE,F1-score,14.93430706
+QDA,JAFFE,Training Time,0.0479617
+QDA,JAFFE,Prediction Time,0.0285636
+QDA,JAFFE - Random Split,Accuracy,25.58139535
+QDA,JAFFE - Random Split,Precision,23.80952381
+QDA,JAFFE - Random Split,Recall,25.17006803
+QDA,JAFFE - Random Split,F1-score,23.94557823
+QDA,JAFFE - Random Split,Training Time,0.0484825
+QDA,JAFFE - Random Split,Prediction Time,0.0247293
+QDA,CK+,Accuracy,23.4375
+QDA,CK+,Precision,3.348214286
+QDA,CK+,Recall,14.28571429
+QDA,CK+,F1-score,5.424954792
+QDA,CK+,Training Time,0.2115355
+QDA,CK+,Prediction Time,0.0533293
+QDA,CK+ - Random Split,Accuracy,24.87046632
+QDA,CK+ - Random Split,Precision,3.55292376
+QDA,CK+ - Random Split,Recall,14.28571429
+QDA,CK+ - Random Split,F1-score,5.690574985
+QDA,CK+ - Random Split,Training Time,0.2120536
+QDA,CK+ - Random Split,Prediction Time,0.0501497
+QDA,KDEF - Subject-Based,Accuracy,17.34693878
+QDA,KDEF - Subject-Based,Precision,17.8968254
+QDA,KDEF - Subject-Based,Recall,17.34693878
+QDA,KDEF - Subject-Based,F1-score,17.43750458
+QDA,KDEF - Subject-Based,Training Time,0.0876298
+QDA,KDEF - Subject-Based,Prediction Time,0.0175659
+QDA,KDEF - Random Split,Accuracy,15.30612245
+QDA,KDEF - Random Split,Precision,16.42080745
+QDA,KDEF - Random Split,Recall,15.30612245
+QDA,KDEF - Random Split,F1-score,15.20950075
+QDA,KDEF - Random Split,Training Time,0.0880673
+QDA,KDEF - Random Split,Prediction Time,0.0251327
+Random Forest (Tuned),JAFFE - Random Split,Accuracy,88.37
+Random Forest (Tuned),JAFFE - Random Split,Precision,90.31
+Random Forest (Tuned),JAFFE - Random Split,Recall,88.44
+Random Forest (Tuned),JAFFE - Random Split,F1-score,87.66
+Random Forest (Tuned),JAFFE - Random Split,Training Time,
+Random Forest (Tuned),JAFFE - Random Split,Prediction Time,
+Random Forest (Tuned),CK+ - Random Split,Accuracy,88.6
+Random Forest (Tuned),CK+ - Random Split,Precision,89.12
+Random Forest (Tuned),CK+ - Random Split,Recall,84.77
+Random Forest (Tuned),CK+ - Random Split,F1-score,86.21
+Random Forest (Tuned),CK+ - Random Split,Training Time,
+Random Forest (Tuned),CK+ - Random Split,Prediction Time,
+Random Forest (Tuned),KDEF - Random Split,Accuracy,73.47
+Random Forest (Tuned),KDEF - Random Split,Precision,73.71
+Random Forest (Tuned),KDEF - Random Split,Recall,73.47
+Random Forest (Tuned),KDEF - Random Split,F1-score,73.1
+Random Forest (Tuned),KDEF - Random Split,Training Time,
+Random Forest (Tuned),KDEF - Random Split,Prediction Time,
+Naive Bayes (Tuned),JAFFE - Random Split,Accuracy,53.48837209
+Naive Bayes (Tuned),JAFFE - Random Split,Precision,66.23582766
+Naive Bayes (Tuned),JAFFE - Random Split,Recall,54.08163265
+Naive Bayes (Tuned),JAFFE - Random Split,F1-score,54.48640995
+Naive Bayes (Tuned),JAFFE - Random Split,Training Time,0.0285862
+Naive Bayes (Tuned),JAFFE - Random Split,Prediction Time,0.0255768
+Naive Bayes (Tuned),CK+ - Random Split,Accuracy,79.79274611
+Naive Bayes (Tuned),CK+ - Random Split,Precision,74.27669748
+Naive Bayes (Tuned),CK+ - Random Split,Recall,74.52696255
+Naive Bayes (Tuned),CK+ - Random Split,F1-score,73.40813773
+Naive Bayes (Tuned),CK+ - Random Split,Training Time,0.060007
+Naive Bayes (Tuned),CK+ - Random Split,Prediction Time,0.0616796
+Naive Bayes (Tuned),KDEF - Random Split,Accuracy,70.40816327
+Naive Bayes (Tuned),KDEF - Random Split,Precision,69.60884354
+Naive Bayes (Tuned),KDEF - Random Split,Recall,70.40816327
+Naive Bayes (Tuned),KDEF - Random Split,F1-score,68.4757853
+Naive Bayes (Tuned),KDEF - Random Split,Training Time,0.0676816
+Naive Bayes (Tuned),KDEF - Random Split,Prediction Time,0.0424649
+KNN,JAFFE - Subject-Based,Accuracy,23.25581395
+KNN,JAFFE - Subject-Based,Precision,24.66386555
+KNN,JAFFE - Subject-Based,Recall,22.78911565
+KNN,JAFFE - Subject-Based,F1-score,17.77210884
+KNN,JAFFE - Subject-Based,Training Time,0.1512945
+KNN,JAFFE - Subject-Based,Prediction Time,0.1067639
+KNN,JAFFE - Random Split,Accuracy,58.13953488
+KNN,JAFFE - Random Split,Precision,64.51247166
+KNN,JAFFE - Random Split,Recall,58.16326531
+KNN,JAFFE - Random Split,F1-score,56.75039246
+KNN,JAFFE - Random Split,Training Time,0.0359407
+KNN,JAFFE - Random Split,Prediction Time,0.0433659
+KNN,CK+ - Subject-Based,Accuracy,71.35416667
+KNN,CK+ - Subject-Based,Precision,56.70070602
+KNN,CK+ - Subject-Based,Recall,56.95938982
+KNN,CK+ - Subject-Based,F1-score,56.18785031
+KNN,CK+ - Subject-Based,Training Time,0.06907
+KNN,CK+ - Subject-Based,Prediction Time,0.0845802
+KNN,CK+ - Random Split,Accuracy,81.34715026
+KNN,CK+ - Random Split,Precision,76.86263277
+KNN,CK+ - Random Split,Recall,76.0636287
+KNN,CK+ - Random Split,F1-score,74.47975382
+KNN,CK+ - Random Split,Training Time,0.0479443
+KNN,CK+ - Random Split,Prediction Time,0.0325414
+KNN,KDEF - Subject-Based,Accuracy,60.20408163
+KNN,KDEF - Subject-Based,Precision,59.68432987
+KNN,KDEF - Subject-Based,Recall,60.20408163
+KNN,KDEF - Subject-Based,F1-score,56.50388131
+KNN,KDEF - Subject-Based,Training Time,0.0345571
+KNN,KDEF - Subject-Based,Prediction Time,0.1501157
+KNN,KDEF - Random Split,Accuracy,66.32653061
+KNN,KDEF - Random Split,Precision,67.43936619
+KNN,KDEF - Random Split,Recall,66.32653061
+KNN,KDEF - Random Split,F1-score,63.40037594
+KNN,KDEF - Random Split,Training Time,0.0202995
+KNN,KDEF - Random Split,Prediction Time,0.0206338
+Decision Tree,JAFFE - Random Split,Accuracy,69.76744186
+Decision Tree,JAFFE - Random Split,Precision,72.72108844
+Decision Tree,JAFFE - Random Split,Recall,70.40816327
+Decision Tree,JAFFE - Random Split,F1-score,69.45554446
+Decision Tree,JAFFE - Random Split,Training Time,0.1973134
+Decision Tree,JAFFE - Random Split,Prediction Time,0.0143506
+Decision Tree,CK+ - Subject-Based,Accuracy,64.58333333
+Decision Tree,CK+ - Subject-Based,Precision,54.51819484
+Decision Tree,CK+ - Subject-Based,Recall,56.22964337
+Decision Tree,CK+ - Subject-Based,F1-score,54.23837214
+Decision Tree,CK+ - Subject-Based,Training Time,1.3398955
+Decision Tree,CK+ - Subject-Based,Prediction Time,0.0193717
+Decision Tree,CK+ - Random Split,Accuracy,75.64766839
+Decision Tree,CK+ - Random Split,Precision,69.10388771
+Decision Tree,CK+ - Random Split,Recall,67.54195716
+Decision Tree,CK+ - Random Split,F1-score,67.63323296
+Decision Tree,CK+ - Random Split,Training Time,0.9336837
+Decision Tree,CK+ - Random Split,Prediction Time,0.0137769
+Decision Tree,KDEF - Subject-Based,Accuracy,53.06122449
+Decision Tree,KDEF - Subject-Based,Precision,52.74975025
+Decision Tree,KDEF - Subject-Based,Recall,53.06122449
+Decision Tree,KDEF - Subject-Based,F1-score,52.26613864
+Decision Tree,KDEF - Subject-Based,Training Time,0.5112667
+Decision Tree,KDEF - Subject-Based,Prediction Time,0.0050554
+Decision Tree,KDEF - Random Split,Accuracy,65.30612245
+Decision Tree,KDEF - Random Split,Precision,65.27080063
+Decision Tree,KDEF - Random Split,Recall,65.30612245
+Decision Tree,KDEF - Random Split,F1-score,64.88362395
+Decision Tree,KDEF - Random Split,Training Time,0.5069458
+Decision Tree,KDEF - Random Split,Prediction Time,0.0064972
+SVM,JAFFE - Subject-Based,Accuracy,58.13953488
+SVM,JAFFE - Subject-Based,Precision,70.5962385
+SVM,JAFFE - Subject-Based,Recall,57.14285714
+SVM,JAFFE - Subject-Based,F1-score,56.73843065
+SVM,JAFFE - Subject-Based,Training Time,0.0736617
+SVM,JAFFE - Subject-Based,Prediction Time,0.0206241
+SVM,JAFFE - Random Split,Accuracy,83.72093023
+SVM,JAFFE - Random Split,Precision,85.26077098
+SVM,JAFFE - Random Split,Recall,83.33333333
+SVM,JAFFE - Random Split,F1-score,82.82967033
+SVM,JAFFE - Random Split,Training Time,0.0376124
+SVM,JAFFE - Random Split,Prediction Time,0.0144788
+SVM,CK+ - Subject-Based,Accuracy,85.9375
+SVM,CK+ - Subject-Based,Precision,77.60215975
+SVM,CK+ - Subject-Based,Recall,78.34673263
+SVM,CK+ - Subject-Based,F1-score,77.38013216
+SVM,CK+ - Subject-Based,Training Time,0.1191122
+SVM,CK+ - Subject-Based,Prediction Time,0.026982
+SVM,CK+ - Random Split,Accuracy,94.30051813
+SVM,CK+ - Random Split,Precision,92.70021855
+SVM,CK+ - Random Split,Recall,91.50904806
+SVM,CK+ - Random Split,F1-score,92.00038057
+SVM,CK+ - Random Split,Training Time,0.1050948
+SVM,CK+ - Random Split,Prediction Time,0.0353942
+SVM,KDEF - Subject-Based,Accuracy,79.59183673
+SVM,KDEF - Subject-Based,Precision,79.99815311
+SVM,KDEF - Subject-Based,Recall,79.59183673
+SVM,KDEF - Subject-Based,F1-score,79.63084876
+SVM,KDEF - Subject-Based,Training Time,0.0737873
+SVM,KDEF - Subject-Based,Prediction Time,0.0169053
+SVM,KDEF - Random Split,Accuracy,73.46938776
+SVM,KDEF - Random Split,Precision,76.54678655
+SVM,KDEF - Random Split,Recall,73.46938776
+SVM,KDEF - Random Split,F1-score,73.64745196
+SVM,KDEF - Random Split,Training Time,0.0744787
+SVM,KDEF - Random Split,Prediction Time,0.018054
+DT (Tuned),JAFFE - Random Split,Accuracy,69.7674
+DT (Tuned),JAFFE - Random Split,Precision,76.1054
+DT (Tuned),JAFFE - Random Split,Recall,70.4082
+DT (Tuned),JAFFE - Random Split,F1-score,68.2146
+DT (Tuned),JAFFE - Random Split,Training Time,0.2187
+DT (Tuned),JAFFE - Random Split,Prediction Time,0.0133
+DT (Tuned),CK+ - Random Split,Accuracy,73.057
+DT (Tuned),CK+ - Random Split,Precision,64.5147
+DT (Tuned),CK+ - Random Split,Recall,64.0933
+DT (Tuned),CK+ - Random Split,F1-score,63.6639
+DT (Tuned),CK+ - Random Split,Training Time,1.3844
+DT (Tuned),CK+ - Random Split,Prediction Time,0.0172
+DT (Tuned),KDEF - Random Split,Accuracy,62.2449
+DT (Tuned),KDEF - Random Split,Precision,62.3876
+DT (Tuned),KDEF - Random Split,Recall,62.2449
+DT (Tuned),KDEF - Random Split,F1-score,61.5894
+DT (Tuned),KDEF - Random Split,Training Time,0.5559
+DT (Tuned),KDEF - Random Split,Prediction Time,0.0194
+KNN (Tuned),JAFFE - Random Split,Accuracy,86.0465
+KNN (Tuned),JAFFE - Random Split,Precision,89.0306
+KNN (Tuned),JAFFE - Random Split,Recall,85.7143
+KNN (Tuned),JAFFE - Random Split,F1-score,86.3717
+KNN (Tuned),JAFFE - Random Split,Training Time,0.0183
+KNN (Tuned),JAFFE - Random Split,Prediction Time,0.0238
+KNN (Tuned),CK+ - Random Split,Accuracy,95.8549
+KNN (Tuned),CK+ - Random Split,Precision,96.1706
+KNN (Tuned),CK+ - Random Split,Recall,94.5578
+KNN (Tuned),CK+ - Random Split,F1-score,94.9502
+KNN (Tuned),CK+ - Random Split,Training Time,0.045
+KNN (Tuned),CK+ - Random Split,Prediction Time,0.0224
+KNN (Tuned),KDEF - Random Split,Accuracy,68.3673
+KNN (Tuned),KDEF - Random Split,Precision,72.4609
+KNN (Tuned),KDEF - Random Split,Recall,68.3673
+KNN (Tuned),KDEF - Random Split,F1-score,67.9907
+KNN (Tuned),KDEF - Random Split,Training Time,0.0314
+KNN (Tuned),KDEF - Random Split,Prediction Time,0.0617
+SVM (Tuned),JAFFE - Random Split,Accuracy,83.7209
+SVM (Tuned),JAFFE - Random Split,Precision,87.5
+SVM (Tuned),JAFFE - Random Split,Recall,84.0136
+SVM (Tuned),JAFFE - Random Split,F1-score,83.9394
+SVM (Tuned),JAFFE - Random Split,Training Time,0.0553
+SVM (Tuned),JAFFE - Random Split,Prediction Time,0.028
+SVM (Tuned),CK+ - Random Split,Accuracy,97.4093
+SVM (Tuned),CK+ - Random Split,Precision,98.2224
+SVM (Tuned),CK+ - Random Split,Recall,96.2056
+SVM (Tuned),CK+ - Random Split,F1-score,97.0425
+SVM (Tuned),CK+ - Random Split,Training Time,0.3263
+SVM (Tuned),CK+ - Random Split,Prediction Time,0.1732
+SVM (Tuned),KDEF - Random Split,Accuracy,80.6122
+SVM (Tuned),KDEF - Random Split,Precision,82.4357
+SVM (Tuned),KDEF - Random Split,Recall,80.6122
+SVM (Tuned),KDEF - Random Split,F1-score,80.0945
+SVM (Tuned),KDEF - Random Split,Training Time,0.0946
+SVM (Tuned),KDEF - Random Split,Prediction Time,0.0664
+Random Forest + PCA (Tuned),KDEF - Subject-Based,Accuracy,76.53061224
+Random Forest + PCA (Tuned),KDEF - Subject-Based,Precision,78.18877551
+Random Forest + PCA (Tuned),KDEF - Subject-Based,Recall,76.53061224
+Random Forest + PCA (Tuned),KDEF - Subject-Based,F1-score,74.98664982
+Random Forest + PCA (Tuned),KDEF - Subject-Based,Training Time,1.8847477
+Random Forest + PCA (Tuned),KDEF - Subject-Based,Prediction Time,0.1753791
+Naive Bayes (Tuned),JAFFE - Subject-Based,Accuracy,53.48837209
+Naive Bayes (Tuned),JAFFE - Subject-Based,Precision,63.75981162
+Naive Bayes (Tuned),JAFFE - Subject-Based,Recall,53.7414966
+Naive Bayes (Tuned),JAFFE - Subject-Based,F1-score,54.14217362
+Naive Bayes (Tuned),JAFFE - Subject-Based,Training Time,0.0594226
+Naive Bayes (Tuned),JAFFE - Subject-Based,Prediction Time,0.0232717
+Naive Bayes + PCA (Tuned),CK+ - Subject-Based,Accuracy,84.89583333
+Naive Bayes + PCA (Tuned),CK+ - Subject-Based,Precision,80.32813792
+Naive Bayes + PCA (Tuned),CK+ - Subject-Based,Recall,82.41805813
+Naive Bayes + PCA (Tuned),CK+ - Subject-Based,F1-score,80.58350406
+Naive Bayes + PCA (Tuned),CK+ - Subject-Based,Training Time,0.2057901
+Naive Bayes + PCA (Tuned),CK+ - Subject-Based,Prediction Time,0.0304979
+Naive Bayes + PCA (Tuned),KDEF - Subject-Based,Accuracy,75.51020408
+Naive Bayes + PCA (Tuned),KDEF - Subject-Based,Precision,76.59441049
+Naive Bayes + PCA (Tuned),KDEF - Subject-Based,Recall,75.51020408
+Naive Bayes + PCA (Tuned),KDEF - Subject-Based,F1-score,75.28760487
+Naive Bayes + PCA (Tuned),KDEF - Subject-Based,Training Time,0.4087636
+Naive Bayes + PCA (Tuned),KDEF - Subject-Based,Prediction Time,0.026235
+QDA + PCA (Tuned),JAFFE - Subject-Based,Accuracy,30.23255814
+QDA + PCA (Tuned),JAFFE - Subject-Based,Precision,28.34308549
+QDA + PCA (Tuned),JAFFE - Subject-Based,Recall,29.93197279
+QDA + PCA (Tuned),JAFFE - Subject-Based,F1-score,27.86683904
+QDA + PCA (Tuned),JAFFE - Subject-Based,Training Time,0.1742357
+QDA + PCA (Tuned),JAFFE - Subject-Based,Prediction Time,0.0251933
+QDA + PCA (Tuned),CK+ - Subject-Based,Accuracy,68.75
+QDA + PCA (Tuned),CK+ - Subject-Based,Precision,57.23162845
+QDA + PCA (Tuned),CK+ - Subject-Based,Recall,57.55308184
+QDA + PCA (Tuned),CK+ - Subject-Based,F1-score,56.77408297
+QDA + PCA (Tuned),CK+ - Subject-Based,Training Time,0.0994019
+QDA + PCA (Tuned),CK+ - Subject-Based,Prediction Time,0.0330085
+QDA + PCA (Tuned),KDEF - Subject-Based,Accuracy,60.20408163
+QDA + PCA (Tuned),KDEF - Subject-Based,Precision,62.14285714
+QDA + PCA (Tuned),KDEF - Subject-Based,Recall,60.20408163
+QDA + PCA (Tuned),KDEF - Subject-Based,F1-score,58.09473178
+QDA + PCA (Tuned),KDEF - Subject-Based,Training Time,0.0768387
+QDA + PCA (Tuned),KDEF - Subject-Based,Prediction Time,0.0270908
+KNN (Tuned),JAFFE - Subject-Based,Accuracy,25.58
+KNN (Tuned),JAFFE - Subject-Based,Precision,30.06
+KNN (Tuned),JAFFE - Subject-Based,Recall,25.17
+KNN (Tuned),JAFFE - Subject-Based,F1-score,21.46
+KNN (Tuned),JAFFE - Subject-Based,Training Time,0.037996769
+KNN (Tuned),JAFFE - Subject-Based,Prediction Time,0.0480532
+KNN (Tuned),CK+ - Subject-Based,Accuracy,77.60416667
+KNN (Tuned),CK+ - Subject-Based,Precision,73.86306296
+KNN (Tuned),CK+ - Subject-Based,Recall,64.86703772
+KNN (Tuned),CK+ - Subject-Based,F1-score,65.75297866
+KNN (Tuned),CK+ - Subject-Based,Training Time,0.027533293
+KNN (Tuned),CK+ - Subject-Based,Prediction Time,0.1023957
+KNN (Tuned),KDEF - Subject-Based,Accuracy,62.24489796
+KNN (Tuned),KDEF - Subject-Based,Precision,66.99642776
+KNN (Tuned),KDEF - Subject-Based,Recall,62.24489796
+KNN (Tuned),KDEF - Subject-Based,F1-score,58.50909222
+KNN (Tuned),KDEF - Subject-Based,Training Time,0.019517899
+KNN (Tuned),KDEF - Subject-Based,Prediction Time,0.0424288
+SVM (Tuned),JAFFE - Subject-Based,Accuracy,46.51162791
+SVM (Tuned),JAFFE - Subject-Based,Precision,65.2014652
+SVM (Tuned),JAFFE - Subject-Based,Recall,46.59863946
+SVM (Tuned),JAFFE - Subject-Based,F1-score,46.93877551
+SVM (Tuned),JAFFE - Subject-Based,Training Time,0.049623251
+SVM (Tuned),JAFFE - Subject-Based,Prediction Time,0.0222279
+SVM (Tuned),CK+ - Subject-Based,Accuracy,82.8125
+SVM (Tuned),CK+ - Subject-Based,Precision,82.09470599
+SVM (Tuned),CK+ - Subject-Based,Recall,76.11214183
+SVM (Tuned),CK+ - Subject-Based,F1-score,75.68145006
+SVM (Tuned),CK+ - Subject-Based,Training Time,0.372699022
+SVM (Tuned),CK+ - Subject-Based,Prediction Time,0.2983534
+SVM (Tuned),KDEF - Subject-Based,Accuracy,80.6122449
+SVM (Tuned),KDEF - Subject-Based,Precision,81.17364428
+SVM (Tuned),KDEF - Subject-Based,Recall,80.6122449
+SVM (Tuned),KDEF - Subject-Based,F1-score,80.56607955
+SVM (Tuned),KDEF - Subject-Based,Training Time,0.091107368
+SVM (Tuned),KDEF - Subject-Based,Prediction Time,0.1336438
+DT (Tuned),JAFFE - Subject-Based,Accuracy,32.55813953
+DT (Tuned),JAFFE - Subject-Based,Precision,57.33124019
+DT (Tuned),JAFFE - Subject-Based,Recall,32.99319728
+DT (Tuned),JAFFE - Subject-Based,F1-score,33.88647693
+DT (Tuned),JAFFE - Subject-Based,Training Time,0.492124319
+DT (Tuned),JAFFE - Subject-Based,Prediction Time,0.0151924
+DT (Tuned),CK+ - Subject-Based,Accuracy,67.1875
+DT (Tuned),CK+ - Subject-Based,Precision,56.09461967
+DT (Tuned),CK+ - Subject-Based,Recall,56.16986188
+DT (Tuned),CK+ - Subject-Based,F1-score,55.59770543
+DT (Tuned),CK+ - Subject-Based,Training Time,1.078393459
+DT (Tuned),CK+ - Subject-Based,Prediction Time,0.0218003
+DT (Tuned),KDEF - Subject-Based,Accuracy,59.18367347
+DT (Tuned),KDEF - Subject-Based,Precision,60.05799756
+DT (Tuned),KDEF - Subject-Based,Recall,59.18367347
+DT (Tuned),KDEF - Subject-Based,F1-score,58.74398347
+DT (Tuned),KDEF - Subject-Based,Training Time,0.639373302
+DT (Tuned),KDEF - Subject-Based,Prediction Time,0.0130233
+QDA (Tuned),JAFFE - Random Split,Accuracy,58.13953488
+QDA (Tuned),JAFFE - Random Split,Precision,63.0952381
+QDA (Tuned),JAFFE - Random Split,Recall,58.16326531
+QDA (Tuned),JAFFE - Random Split,F1-score,57.01631702
+QDA (Tuned),JAFFE - Random Split,Training Time,0.0721189
+QDA (Tuned),JAFFE - Random Split,Prediction Time,0.0367406
+QDA (Tuned),CK+ - Random Split,Accuracy,93.2642487
+QDA (Tuned),CK+ - Random Split,Precision,92.78709908
+QDA (Tuned),CK+ - Random Split,Recall,89.37529077
+QDA (Tuned),CK+ - Random Split,F1-score,90.49514158
+QDA (Tuned),CK+ - Random Split,Training Time,0.2078684
+QDA (Tuned),CK+ - Random Split,Prediction Time,0.032641
+QDA (Tuned),KDEF - Random Split,Accuracy,77.55102041
+QDA (Tuned),KDEF - Random Split,Precision,77.86078068
+QDA (Tuned),KDEF - Random Split,Recall,77.55102041
+QDA (Tuned),KDEF - Random Split,F1-score,77.36521829
+QDA (Tuned),KDEF - Random Split,Training Time,0.4849155
+QDA (Tuned),KDEF - Random Split,Prediction Time,0.0360929
+Decision Tree,JAFFE - Subject-Based,Accuracy,51.16
+Decision Tree,JAFFE - Subject-Based,Precision,57.62
+Decision Tree,JAFFE - Subject-Based,Recall,51.7
+Decision Tree,JAFFE - Subject-Based,F1-score,50.69
+Decision Tree,JAFFE - Subject-Based,Training Time,0.639373302
+Decision Tree,JAFFE - Subject-Based,Prediction Time,0.0130233
