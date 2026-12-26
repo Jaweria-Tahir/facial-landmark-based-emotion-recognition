@@ -419,3 +419,9 @@ Decision Tree,JAFFE - Subject-Based,Recall,51.7
 Decision Tree,JAFFE - Subject-Based,F1-score,50.69
 Decision Tree,JAFFE - Subject-Based,Training Time,0.639373302
 Decision Tree,JAFFE - Subject-Based,Prediction Time,0.0130233
+Random Forest + PCA (Tuned),JAFFE,Accuracy,60.46511628
+Random Forest + PCA (Tuned),JAFFE,Precision,69.64285714
+Random Forest + PCA (Tuned),JAFFE,Recall,59.86394558
+Random Forest + PCA (Tuned),JAFFE,F1-score,56.42857143
+Random Forest + PCA (Tuned),JAFFE,Training Time,1.3527516
+Random Forest + PCA (Tuned),JAFFE,Prediction Time,0.1627473
