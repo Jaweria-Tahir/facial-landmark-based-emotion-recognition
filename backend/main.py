@@ -10,7 +10,6 @@ Split = Literal["subject", "random"]
 MAX_BYTES = 10 * 1024 * 1024
 
 app = FastAPI(title="FaceBox • FER.ai API")
-ALLOWED_ORIGINS=https://facial-landmark-based-emotion-recog-sand.vercel.app
 app.add_middleware(CORSMiddleware,
     allow_origins=os.getenv("ALLOWED_ORIGINS", "http://localhost:3000,http://localhost:5173").split(","),
     allow_methods=["GET", "POST"], allow_headers=["*"])
