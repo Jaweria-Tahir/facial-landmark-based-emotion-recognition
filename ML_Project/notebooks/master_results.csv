@@ -1,0 +1,6 @@
+Random Forest + PCA (Tuned),JAFFE,Accuracy,60.46511627906976
+Random Forest + PCA (Tuned),JAFFE,Precision,69.64285714285714
+Random Forest + PCA (Tuned),JAFFE,Recall,59.863945578231295
+Random Forest + PCA (Tuned),JAFFE,F1-score,56.42857142857143
+Random Forest + PCA (Tuned),JAFFE,Training Time,1.352751599973999
+Random Forest + PCA (Tuned),JAFFE,Prediction Time,0.162747299997136
