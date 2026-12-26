@@ -3,14 +3,17 @@ from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from predict import Predictor
 from preprocessing import PipelineError
+import os
 
 Classifier = Literal["knn", "decision_tree", "svm", "random_forest", "naive_bayes", "qda"]
 Split = Literal["subject", "random"]
 MAX_BYTES = 10 * 1024 * 1024
 
 app = FastAPI(title="FaceBox • FER.ai API")
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000", "http://localhost:5173"],
-                   allow_methods=["GET", "POST"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware,
+    allow_origins=os.getenv("ALLOWED_ORIGINS", "http://localhost:3000,http://localhost:5173").split(","),
+    allow_methods=["GET", "POST"], allow_headers=["*"])
+
 predictor = Predictor()
 
 
