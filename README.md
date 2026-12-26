@@ -4,6 +4,18 @@
 
 This project recognizes emotions from face images. It is an approximate reproduction of Ayeche and Alti (2021). We find 68 face landmarks, build triangles between them, and get 888 features per image. We compare six classical machine learning models on JAFFE, CK+ and KDEF. We test in two ways: with new people (subject-based) and with a random image split. SVM gives the best overall result. A React web app with a Python backend is also included.
 
+## Research Paper
+
+**Facial Expressions Recognition Based on Delaunay Triangulation of Landmark and Machine Learning**
+
+- **Authors:** Ayeche, F. and Alti, A. (2021)
+- **Journal:** Traitement du Signal, 38(6), 1575-1586
+- **DOI:** [10.18280/ts.380602](https://doi.org/10.18280/ts.380602)
+- **Idea:** Find face landmarks, connect them with Delaunay triangles, and use the triangle features to recognize emotions.
+- **Classifiers:** KNN, Naive Bayes, Decision Tree, QDA, Random Forest and SVM.
+- **Datasets:** CK+, KDEF, JAFFE and MUG. We use the first three.
+- **Main focus:** The paper highlights its QDA approach. In our tests, SVM gave the best overall result.
+  
 ## Key Results
 
 | Item | Details |
@@ -136,14 +148,38 @@ The feature CSVs are already in `Reproduction/outputs/`, so you can go straight 
 
 Run the six notebooks in `Reproduction/notebooks/`, in any order. They train default and tuned models on the subject-based and random splits. Some also show a predicted test image as a demo.
 
-## Datasets (not shared here)
+## Dataset Access Instructions
 
-| Dataset | Source | Put in | Notes |
-|---|---|---|---|
-| JAFFE | Zenodo | `Reproduction/datasets/JAFFE/` | 213 images, 10 people, 7 expressions |
-| CK+ | Kaggle copy | `Reproduction/datasets/CK+/` | One folder per emotion, 964 images |
-| KDEF | Official KDEF site (request) | `Reproduction/datasets/KDEF_and_AKDEF/KDEF/` | Frontal images, 490 images, 70 people, research use only |
-| MUG | Aristotle University of Thessaloniki | Not used | Access pending |
+The datasets are not shared in this repository.
+
+### 1. CK+ (Extended Cohn-Kanade)
+
+- **Source:** [Kaggle](https://www.kaggle.com/datasets/shuvoalok/ckdataset)
+- **Steps:** Download → unzip into `Reproduction/datasets/CK+/`
+- **Note:** Kaggle copy; it may differ from the original dataset and the paper.
+- **Citation:** Lucey et al. (2010).
+
+### 2. JAFFE
+
+- **Source:** [Zenodo](https://zenodo.org/records/14974867)
+- **Steps:** Download → unzip into `Reproduction/datasets/JAFFE/`
+- **Total:** 213 images, 10 subjects, 7 expressions.
+- **Citation:** Lyons et al. (1998).
+
+### 3. KDEF
+
+- **Source:** [Official KDEF](https://kdef.se)
+- **Steps:** Request/download → unzip into `Reproduction/datasets/KDEF_and_AKDEF/KDEF/`
+- **Used:** Frontal images (S suffix): 490 images, 70 subjects, 7 expressions.
+- **License:** Research use only; no redistribution.
+- **Citation:** Lundqvist et al. (1998).
+
+### 4. MUG
+
+- **Source:** MUG Database (Aristotle University of Thessaloniki).
+- **Steps:** Request academic access. Not used in this project.
+- **Status:** Pending.
+- **Citation:** Aifanti et al. (2010).
 
 ## Differences From the Paper
 
@@ -151,10 +187,6 @@ Run the six notebooks in `Reproduction/notebooks/`, in any order. They train def
 - We get 111 triangles. The paper says 109.
 - Our CK+ copy has about 3 frames per sequence.
 - Similarity metrics (MSE, PSNR and others) are not reproduced.
-
-## Authors
-
-Jaweria Tahir and Sumiya Anjum. Machine Learning semester project, COMSATS Lahore. Instructor: Sir Qaiser Habib.
 
 ## References
 
