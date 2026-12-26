@@ -136,8 +136,6 @@ The feature CSVs are already in `Reproduction/outputs/`, so you can go straight 
 
 Run the six notebooks in `Reproduction/notebooks/`, in any order. They train default and tuned models on the subject-based and random splits. Some also show a predicted test image as a demo.
 
-The reported results are in `Reproduction/outputs/master_results.csv`. Some notebook cells add rows to a `master_results.csv` in the notebooks folder. Running them again can add duplicate rows.
-
 ## Datasets (not shared here)
 
 | Dataset | Source | Put in | Notes |
