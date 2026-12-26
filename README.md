@@ -1,148 +1,165 @@
-# Facial Expression Recognition Using Machine Learning
+# Facial Landmark-Based Emotion Recognition
 
-Reproduction of a research paper on facial expression recognition using 68-point facial landmarks, Delaunay triangulation, and six classical machine learning classifiers. Evaluates model performance across four facial expression datasets and compares results with the original paper.
+## Abstract
 
-## About
+This project recognizes emotions from face images. It is an approximate reproduction of Ayeche and Alti (2021). We find 68 face landmarks, build triangles between them, and get 888 features per image. We compare six classical machine learning models on JAFFE, CK+ and KDEF. We test in two ways: with new people (subject-based) and with a random image split. SVM gives the best overall result. A React web app with a Python backend is also included.
 
-We reproduce this paper:
+## Key Results
 
-Ayeche, F. and Alti, A. (2021). Facial Expressions Recognition Based on Delaunay
-Triangulation of Landmark and Machine Learning. Traitement du Signal, 38(6), 1575-1586.
-https://doi.org/10.18280/ts.380602
+| Item | Details |
+|---|---|
+| Best model overall | SVM |
+| Best accuracy, new people | 85.94% (SVM, CK+) |
+| Best accuracy, random split | 97.41% (Tuned SVM, CK+) |
+| Datasets | JAFFE, CK+, KDEF |
+| Features | Landmark triangles (888 per image) |
+| Tuning | Cross-validation search (3 or 5 folds) |
 
-We test on JAFFE, CK+ and KDEF. MUG is not used (access still pending).
-This is an approximate reproduction, not an exact one.
+## Model Ranking (Best to Worst)
+
+Average accuracy over the three datasets. For each dataset we took the higher of default and tuned. This choice uses test scores, so the averages are a little optimistic.
+
+| Rank | Subject-based (main) | Accuracy | Random split | Accuracy |
+|---|---|---|---|---|
+| 1 | SVM | 74.90 | SVM | 87.25 |
+| 2 | Random Forest | 71.53 | Random Forest | 83.99 |
+| 3 | Naive Bayes | 71.30 | KNN | 83.42 |
+| 4 | Decision Tree | 59.18 | QDA | 76.32 |
+| 5 | KNN | 55.14 | Decision Tree | 70.24 |
+| 6 | QDA | 53.06 | Naive Bayes | 67.90 |
+
+Random-split scores are mostly higher because the same person can be in training and testing.
+
+## Why Two Splits?
+ 
+The paper uses an 80% training and 20% testing split. It does not clearly say whether images are split at random or by person. We test both.
+ 
+- **Random split:** images are mixed, so the same person can be in training and testing. The model may learn the person's face, so scores can look too high.
+- **Subject-based split (added for a fair test):** people in testing are never seen in training. This is closer to real use.
+ 
+| Dataset | Best with random split | Best with new people |
+|---|---|---|
+| JAFFE | 88.37 (Random Forest, tuned) | 60.47 (Random Forest + PCA) |
+| CK+ | 97.41 (SVM, tuned) | 85.94 (SVM) |
+| KDEF | 80.61 (SVM, tuned) | 80.61 (SVM, tuned) |
+ 
+All values are accuracy (%). The best model is picked using test scores, so read them as slightly optimistic.
+ 
+Precision, recall, F1-score and time for every run are in [`master_results.csv`](Reproduction/outputs/master_results.csv).
+ 
 
 ## Pipeline at a Glance
 
+```text
 Images (JAFFE, CK+, KDEF)
--> 1. Labels and subject IDs from file names
--> 2. Face detection (Viola-Jones)
--> 3. 68 facial landmarks (Dlib)
--> 4. Table of all extracted info (saved)
--> 5. Train/test split (by subject, and random)
--> 6. GPA normalization (training data only)
--> 7. Delaunay triangulation (one fixed mesh)
--> 8. Feature vector (888 numbers per image)
--> 9. Train six classifiers (default)
--> 10. Tune (cross-validation search, PCA)
--> 11. Evaluate and save to master_results.csv
--> 12. Compare with the paper
+ -> 1. Labels and person IDs
+ -> 2. Face detection (Viola-Jones)
+ -> 3. 68 facial landmarks (Dlib)
+ -> 4. Save extracted information
+ -> 5. Train/test split (by person, and random)
+ -> 6. GPA normalization
+ -> 7. Delaunay triangulation
+ -> 8. 888 features per image
+ -> 9. Train six models
+ -> 10. Tune (cross-validation, PCA)
+ -> 11. Evaluate and save results
+ -> 12. Compare with the paper
+```
 
-## Full Pipeline, Step by Step
+## Methodology
 
-### Step 1: Dataset Loading and Labelling
+1. **Loading and labels:** read emotion and person ID from file and folder names.
+2. **Face detection:** Viola-Jones with the OpenCV Haar cascade.
+3. **Landmarks:** 68 points with Dlib.
+4. **Data collection:** save dataset name, image path, emotion, person ID and landmarks in `extracted_landmarks.pkl`.
+5. **Split:** 80/20 by person (different people in training and testing), and 80/20 random for comparison with the paper.
+6. **GPA:** remove differences in position, size and rotation. The mean shape comes from training data only.
+7. **Triangulation:** one fixed Delaunay mesh from the training mean shape (111 triangles).
+8. **Features:** 3 corners and the centroid of each triangle (8 numbers), 888 in total. Saved as CSV files.
+9. **Training:** KNN, Decision Tree, SVM, Random Forest, Gaussian Naive Bayes, QDA.
+10. **Tuning:** grid or randomized search with 3 or 5 folds. PCA is tried for Random Forest, Naive Bayes and QDA.
+11. **Evaluation:** accuracy, precision, recall, F1-score, training time, prediction time.
+12. **Comparison:** our random-split, subject-based and tuned results are compared with the paper.
 
-Load JAFFE, CK+, and KDEF. Extract emotion labels and subject IDs from filenames or folder names.
+## Important Settings
 
-### Step 2: Face Detection
+- Random seed: 42 (splits, models, cross-validation).
+- Main result: subject-based split, with no person in both training and testing.
+- GPA and the triangle mesh come from training data only.
+- Default models: KNN (k=5, scaled), Decision Tree (seed 42), linear SVM (C=1, scaled), Random Forest (seed 42), Gaussian Naive Bayes, QDA.
 
-Detect faces using the Viola-Jones algorithm with OpenCV Haar Cascade.
+## Main Findings
 
-### Step 3: Landmark Detection
+- SVM is the most reliable model overall.
+- Random-split scores are higher because the same person appears in training and testing. Subject-based scores are the honest ones.
+- QDA is very weak with default settings. It improves a lot after tuning.
 
-Extract 68 facial landmarks using Dlib. This differs slightly from the paper's described methodology.
+## Repository Structure
 
-### Step 4: Data Collection
+```text
+facial-landmark-based-emotion-recognition/
+├── Reproduction/
+│   ├── Feature Extraction.ipynb
+│   ├── extracted_landmarks.pkl
+│   ├── notebooks/
+│   │   ├── 1-KNN.ipynb
+│   │   ├── 2-Decision_Tree.ipynb
+│   │   ├── 3-SVM.ipynb
+│   │   ├── 4_Random Forest.ipynb
+│   │   ├── 5_Naive_Bayes.ipynb
+│   │   └── 6_QDA.ipynb
+│   └── outputs/          (feature CSVs and master_results.csv)
+├── backend/              (API, saved models, landmark model files)
+├── frontend/             (React web app)
+├── README.md
+└── Report.pdf
+```
 
-Store dataset names, image paths, emotion labels, subject IDs, and landmarks in `outputs/extracted_landmarks.pkl`.
+## How to Run
 
-### Step 5: Train/Test Split
+Install the libraries:
 
-Apply an 80/20 split using two approaches:
+```bash
+pip install numpy pandas scikit-learn joblib matplotlib seaborn scipy opencv-python dlib-bin jupyter
+```
 
-- **Subject-based:** Different subjects in training and testing.
-- **Random:** Random image split for comparison with the paper.
+**Step 1: Feature extraction** (needed only to rebuild the features)
 
-### Step 6: GPA Normalization
+1. Put the datasets inside `Reproduction/` (see the table below).
+2. Copy the two files from `backend/models/` into a new folder, `Reproduction/models/`.
+3. In the notebook, make sure the code that saves the subject-based CSV files is not commented out.
+4. Run `Feature Extraction.ipynb`.
 
-Apply Generalized Procrustes Analysis to remove differences in position, scale, and rotation. Calculate the reference shape using training data only.
+The feature CSVs are already in `Reproduction/outputs/`, so you can go straight to Step 2.
 
-### Step 7: Delaunay Triangulation
+**Step 2: Models**
 
-Create one fixed triangular mesh using the training mean shape. Our implementation produces 111 triangles, compared with 109 in the paper.
+Run the six notebooks in `Reproduction/notebooks/`, in any order. They train default and tuned models on the subject-based and random splits. Some also show a predicted test image as a demo.
 
-### Step 8: Feature Extraction
+The reported results are in `Reproduction/outputs/master_results.csv`. Some notebook cells add rows to a `master_results.csv` in the notebooks folder. Running them again can add duplicate rows.
 
-Extract the coordinates of three triangle corners and the centroid (8 features per triangle), producing **888 features per image**. Save the feature CSV files in `outputs/`.
+## Datasets (not shared here)
 
-### Step 9: Model Training
+| Dataset | Source | Put in | Notes |
+|---|---|---|---|
+| JAFFE | Zenodo | `Reproduction/datasets/JAFFE/` | 213 images, 10 people, 7 expressions |
+| CK+ | Kaggle copy | `Reproduction/datasets/CK+/` | One folder per emotion, 964 images |
+| KDEF | Official KDEF site (request) | `Reproduction/datasets/KDEF_and_AKDEF/KDEF/` | Frontal images, 490 images, 70 people, research use only |
+| MUG | Aristotle University of Thessaloniki | Not used | Access pending |
 
-Train six classical machine learning classifiers:
+## Differences From the Paper
 
-- K-Nearest Neighbors (KNN)
-- Decision Tree (DT)
-- Support Vector Machine (SVM)
-- Random Forest (RF)
-- Gaussian Naive Bayes (NB)
-- Quadratic Discriminant Analysis (QDA)
-
-### Step 10: Hyperparameter Tuning
-
-Use Grid Search or Randomized Search with stratified 5-fold cross-validation. Also experiment with PCA for dimensionality reduction.
-
-### Step 11: Model Evaluation
-
-Evaluate models using accuracy, precision, recall, F1-score, training time, and prediction time. Save results in `master_results.csv`.
-
-### Step 12: Comparison with the Paper
-
-Compare original paper results with our random-split results, subject-based results, and tuned models across JAFFE, CK+, and KDEF.
-
-## Folder layout
-
-See the `Reproduction/` folder for the feature extraction notebook, `extracted_landmarks.pkl`, and the `code/` folder containing notebooks for all six trained classifiers.
-
-## Dataset access (we do not share the data)
-
-| Dataset | Source                               | Put in                        | Notes                                                                                               |
-| ------- | ------------------------------------ | ----------------------------- | --------------------------------------------------------------------------------------------------- |
-| JAFFE   | Zenodo                               | datasets/JAFFE/               | 213 images, 10 people, 7 expressions. Lyons et al. (1998)                                           |
-| CK+     | Kaggle copy                          | datasets/CK+/                 | One folder per emotion. The Kaggle copy may differ from the original. Lucey et al. (2010)           |
-| KDEF    | Official KDEF site (request)         | datasets/KDEF_and_AKDEF/KDEF/ | We use frontal images (S suffix): 490 images, 70 people. Research use only. Lundqvist et al. (1998) |
-| MUG     | Aristotle University of Thessaloniki | not used                      | Access pending. Aifanti et al. (2010)                                                               |
-
-## How to run
-
-1. Run `Feature_Extraction.ipynb` first. It:
-   - reads emotion labels and person IDs from the file names
-   - detects faces (Viola-Jones) and finds 68 landmarks (Dlib)
-   - splits train/test by person (80/20, seed 42) and also randomly (80/20, seed 42)
-   - applies GPA using training data only
-   - builds one fixed Delaunay mesh (111 triangles) and 888 features per image
-   - saves landmarks, GPA data and feature CSVs into outputs/
-2. Run the six classifier notebooks in any order. Each one trains the default and the
-   tuned model on each dataset, for the subject-based split and the random split.
-   The KNN, SVM and tuned notebooks also show a predicted test image (demo).
-3. All results are collected in `master_results.csv`
-   (accuracy, precision, recall, F1-score, training time, prediction time).
-
-## Important settings
-
-- Random seed: 42 everywhere (splits, models, cross-validation)
-- Main result: subject-based split (no person in both train and test)
-- Random split: only to compare with the paper (same person can be in both sets)
-- GPA and the triangle mesh come from training data only (no leakage)
-- Features: 111 triangles x 8 numbers (3 corners x,y + centroid x,y) = 888
-- Default models: RF (seed 42), GaussianNB, QDA, KNN (k=5, scaled), DT (seed 42), SVM (linear, C=1, scaled)
-- Tuning: stratified 5-fold cross-validation search; PCA used for QDA, NB and RF
-
-## Main findings
-
-- SVM is the most reliable classifier overall.
-- Random-split scores are higher because the same person appears in train and test.
-  Subject-based scores are the honest ones.
-- QDA does not reach the paper's scores unless PCA is used.
-
-## Known issues
-
-- Dlib landmarks are used (the paper says AAM/ASM in its algorithm but Dlib in Section 5.1).
-- We get 111 triangles, the paper says 109.
-- Our CK+ copy has about 3 frames per sequence (964 images).
+- We use Dlib landmarks. The paper mentions AAM/ASM in its algorithm and Dlib in Section 5.1.
+- We get 111 triangles. The paper says 109.
+- Our CK+ copy has about 3 frames per sequence.
 - Similarity metrics (MSE, PSNR and others) are not reproduced.
 
-## Citations
+## Authors
 
-Ayeche and Alti (2021); Lucey et al. (2010) CK+; Lyons et al. (1998) JAFFE;
-Lundqvist et al. (1998) KDEF; Aifanti et al. (2010) MUG; King (2009) Dlib;
-Viola and Jones (2001); Pedregosa et al. (2011) scikit-learn.
+Jaweria Tahir and Sumiya Anjum. Machine Learning semester project, COMSATS Lahore. Instructor: Sir Qaiser Habib.
+
+## References
+
+- Ayeche, F. and Alti, A. (2021). Facial Expressions Recognition Based on Delaunay Triangulation of Landmark and Machine Learning. Traitement du Signal, 38(6), 1575-1586. https://doi.org/10.18280/ts.380602
+- Lyons et al. (1998), JAFFE. Lucey et al. (2010), CK+. Lundqvist et al. (1998), KDEF. Aifanti et al. (2010), MUG.
+- King (2009), Dlib. Viola and Jones (2001). Pedregosa et al. (2011), scikit-learn.
